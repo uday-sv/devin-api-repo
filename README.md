@@ -18,6 +18,16 @@ uvicorn main:app --reload
 
 Interactive API documentation (Swagger UI) is available at `http://localhost:8000/docs`.
 
+## Web UI (Streamlit)
+
+With the API running, start the UI in a second terminal:
+
+```bash
+streamlit run app.py
+```
+
+Then open `http://localhost:8501` — you can view, add, edit, and delete employees from the browser.
+
 ## Endpoints
 
 | Method | Path                  | Description              |
